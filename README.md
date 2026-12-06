@@ -15,6 +15,11 @@ IIT Bombay). Theme 11: Disaster Mitigation & Resilience. Team **kavach**, Jammu 
 > in all three weather models; with no action there are **674**. The cost of that hold is a long queue at the
 > Katra gate, which the system also models.
 
+## Demo video and pitch
+- **Demo video (4:44, 1080p, with voiceover):** [docs/pitch/JK_kavach_Video.mp4](docs/pitch/JK_kavach_Video.mp4) (18.9 MB; use "Download raw file" if it does not play in the browser).
+- **Pitch deck (7 slides, HSC template):** [PDF](docs/pitch/JK_kavach_Deck.pdf) · [PPTX](docs/pitch/JK_kavach_Deck.pptx)
+- **Talk track and jury Q&A prep:** [docs/pitch/presentation-round.md](docs/pitch/presentation-round.md)
+
 ## The problem
 Three recent yatra disasters in J&K show the same break (sources in [docs/research.md](docs/research.md)):
 
